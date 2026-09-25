@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>StripePaymentLink__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Stripe Payment Link</label>
+    <referenceTo>StripePaymentLink__c</referenceTo>
+    <relationshipLabel>Stripe Payment Transactions</relationshipLabel>
+    <relationshipName>Stripe_Payment_Transactions</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

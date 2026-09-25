@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Method_Type__c</fullName>
+    <description>Stripe payment method type describing how the customer paid.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The type of payment method used (e.g. card, sepa_debit, ideal).</inlineHelpText>
+    <label>Payment Method Type</label>
+    <length>100</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

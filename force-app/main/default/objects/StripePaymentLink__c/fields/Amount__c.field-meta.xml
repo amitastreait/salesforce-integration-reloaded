@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount__c</fullName>
+    <description>Total amount to be collected through this Stripe payment link, stored with a scale of 2 decimal places.</description>
+    <inlineHelpText>The monetary amount of this Stripe payment link.</inlineHelpText>
+    <label>Amount</label>
+    <precision>16</precision>
+    <required>true</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>
