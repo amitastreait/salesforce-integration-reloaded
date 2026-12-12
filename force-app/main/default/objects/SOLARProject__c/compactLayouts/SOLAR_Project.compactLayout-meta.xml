@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SOLAR_Project</fullName>
+    <fields>Name</fields>
+    <fields>Account__c</fields>
+    <fields>Project_Type__c</fields>
+    <fields>Project_Status__c</fields>
+    <fields>Start_Date__c</fields>
+    <fields>TargetCompletionDate__c</fields>
+    <fields>ExpectedSystemSize__c</fields>
+    <fields>OwnerId</fields>
+    <label>SOLAR Project</label>
+</CompactLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validity__c</fullName>
+    <description>Number of days the payment link remains valid from its creation date before it expires.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The number of days this payment link stays active before expiring.</inlineHelpText>
+    <label>Validity</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

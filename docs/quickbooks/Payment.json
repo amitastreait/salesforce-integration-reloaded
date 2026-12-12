@@ -1,0 +1,17 @@
+{
+    "CustomerRef": {
+        "value": "1"
+    },
+    "TotalAmt": 1500.00,
+    "Line": [
+        {
+            "Amount": 1500.00,
+            "LinkedTxn": [
+                {
+                    "TxnId": "148",
+                    "TxnType": "Invoice"
+                }
+            ]
+        }
+    ]
+}

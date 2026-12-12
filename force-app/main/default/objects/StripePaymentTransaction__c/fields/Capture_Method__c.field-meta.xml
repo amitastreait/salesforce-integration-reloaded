@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Capture_Method__c</fullName>
+    <description>Stripe capture method for the PaymentIntent, indicating whether the charge is captured automatically or manually.</description>
+    <inlineHelpText>How funds are captured for this payment: automatically at authorization or manually at a later time.</inlineHelpText>
+    <label>Capture Method</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>automatic</fullName>
+                <default>true</default>
+                <label>automatic</label>
+            </value>
+            <value>
+                <fullName>manual</fullName>
+                <default>false</default>
+                <label>manual</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>SOLARProject__c.SOLAR_Project</members>
+		<name>CompactLayout</name>
+	</types>
+	<types>
+		<members>Account.External_ID__c</members>
+		<members>Account.QuickBooks_Customer_ID__c</members>
+		<members>Opportunity.Invoice_Status__c</members>
+		<members>Opportunity.QuickBooks_Invoice_ID__c</members>
+        <members>Opportunity.SOLARProject__c</members>
+		<members>Product2.QBExternalID__c</members>
+		<members>Product2.QuickBooks_Item_ID__c</members>
+		<members>Product2.Sync_With_QuickBooks__c</members>
+		<members>Product2.Synced_With_Quickbooks__c</members>
+		<name>CustomField</name>
+	</types>
+	<types>
+		<members>SOLARProject__c</members>
+        <members>PaymentTransaction__c</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
+		<members>SOLARProject__c</members>
+		<name>CustomTab</name>
+	</types>
+	<types>
+		<members>SOLARProject__c-SOLAR Project Layout</members>
+		<name>Layout</name>
+	</types>
+	<types>
+		<members>SUNHaven_SOLAR_Permissions</members>
+		<name>PermissionSet</name>
+	</types>
+	<types>
+		<members>Account.Update_Account</members>
+		<members>Opportunity.Update_Opportunity</members>
+		<name>QuickAction</name>
+	</types>
+	<version>67.0</version>
+</Package>

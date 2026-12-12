@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Refund_Layout</fullName>
+    <fields>Name</fields>
+    <fields>Parent_Payment_Id__c</fields>
+    <fields>Amount__c</fields>
+    <fields>Payment_Date_Time__c</fields>
+    <fields>Payment_Source__c</fields>
+    <fields>Stripe_Customer_ID__c</fields>
+    <fields>Stripe_Payment_Intent_ID__c</fields>
+    <fields>Stripe_Payment_Method_ID__c</fields>
+    <fields>Status_Code__c</fields>
+    <fields>Capture_Method__c</fields>
+    <label>Refund Layout</label>
+</CompactLayout>

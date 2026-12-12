@@ -5,11 +5,19 @@
 		<name>AuthProvider</name>
 	</types>
 	<types>
+		<members>SOLARProject__c.SOLAR_Project</members>
+		<name>CompactLayout</name>
+	</types>
+	<types>
 		<members>Account.External_ID__c</members>
+		<members>Account.QuickBooks_Customer_ID__c</members>
 		<members>Case.Agent__c</members>
 		<members>Case.ZendeskErrorMessage__c</members>
 		<members>Case.Zendesk_Ticket_Id__c</members>
+		<members>Opportunity.Invoice_Status__c</members>
+		<members>Opportunity.QuickBooks_Invoice_ID__c</members>
 		<members>Product2.QBExternalID__c</members>
+		<members>Product2.QuickBooks_Item_ID__c</members>
 		<members>Product2.Sync_With_QuickBooks__c</members>
 		<members>Product2.Synced_With_Quickbooks__c</members>
 		<name>CustomField</name>
@@ -69,11 +77,15 @@
 		<members>RazorpayConfig__mdt</members>
 		<members>RazorpayPaymentLink__c</members>
 		<members>SAP_Account__e</members>
+		<members>SOLARProject__c</members>
 		<members>ScheduledCourse__c</members>
 		<members>Services__c</members>
 		<members>Skill__c</members>
 		<members>Spotify__mdt</members>
 		<members>StripeInvoice__c</members>
+		<members>StripePaymentLink__c</members>
+		<members>StripePaymentTransaction__c</members>
+		<members>Stripe_Webhook_Setting__mdt</members>
 		<members>TestMetadata__mdt</members>
 		<members>Trainer__c</members>
 		<members>TrainingCenter__c</members>
@@ -110,6 +122,9 @@
 		<members>Course_Record_Page</members>
 		<members>Media_Record_Page</members>
 		<members>Scheduled_Course_Record_Page</members>
+		<members>Stripe_Payment_Link_Record_Page</members>
+		<members>Stripe_Payment_Transaction_Record_Page</members>
+		<members>Stripe_Payment_Transaction_Record_Page1</members>
 		<name>FlexiPage</name>
 	</types>
 	<types>
@@ -144,11 +159,16 @@
 		<members>Project__c-Project Layout</members>
 		<members>RazorpayConfig__mdt-Razorpay Config Layout</members>
 		<members>RazorpayPaymentLink__c-Razorpay Payment Link Layout</members>
+		<members>SOLARProject__c-SOLAR Project Layout</members>
 		<members>ScheduledCourse__c-Scheduled Course Layout</members>
 		<members>Services__c-Services Layout</members>
 		<members>Skill__c-Skill Layout</members>
 		<members>Spotify__mdt-Spotify Layout</members>
 		<members>StripeInvoice__c-Stripe Invoice Layout</members>
+		<members>StripePaymentLink__c-Stripe Payment Link Layout</members>
+		<members>StripePaymentTransaction__c-Stripe Payment Layout</members>
+		<members>StripePaymentTransaction__c-Stripe Refund Layout</members>
+		<members>Stripe_Webhook_Setting__mdt-Stripe Webhook Setting Layout</members>
 		<members>TestMetadata__mdt-Test Metadata Layout</members>
 		<members>Trainer__c-Trainer Layout</members>
 		<members>TrainingCenter__c-Training Center Layout</members>
@@ -173,10 +193,20 @@
 	<types>
 		<members>BookingPermissionSet</members>
 		<members>Password_Never_Expires</members>
+		<members>SUNHaven_SOLAR_Permissions</members>
 		<members>Salesforce_Integration_Object</members>
+		<members>Stripe_Payment_Admin</members>
 		<members>UserExternalCredentialsObjectAccess</members>
 		<members>User_External_Credentials_Object_Access_V1</members>
 		<name>PermissionSet</name>
+	</types>
+	<types>
+		<members>Account.Update_Account</members>
+		<members>Opportunity.Update_Opportunity</members>
+		<members>Order.Update_Order</members>
+		<members>StripePaymentLink__c.Update_Stripe_Payment_Link</members>
+		<members>StripePaymentTransaction__c.Update_Payment_Transaction</members>
+		<name>QuickAction</name>
 	</types>
 	<types>
 		<members>GoogleAPIs</members>
@@ -196,5 +226,5 @@
 		<members>Opportunity.Send_Opportunities_to_SAP</members>
 		<name>WorkflowOutboundMessage</name>
 	</types>
-	<version>60.0</version>
+	<version>67.0</version>
 </Package>

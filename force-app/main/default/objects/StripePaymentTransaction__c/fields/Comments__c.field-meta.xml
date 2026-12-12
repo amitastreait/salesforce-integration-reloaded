@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Comments__c</fullName>
+    <description>Additional comments or context captured by users or integrations for this transaction.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Free-text notes or remarks about this payment transaction.</inlineHelpText>
+    <label>Comments</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

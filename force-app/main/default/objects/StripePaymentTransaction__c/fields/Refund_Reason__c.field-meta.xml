@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Refund_Reason__c</fullName>
+    <description>Explanation captured when a refund is processed against this payment.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The reason recorded for issuing a refund on this transaction.</inlineHelpText>
+    <label>Refund Reason</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

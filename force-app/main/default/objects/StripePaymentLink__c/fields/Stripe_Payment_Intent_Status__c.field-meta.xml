@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stripe_Payment_Intent_Status__c</fullName>
+    <description>Lifecycle status of the Stripe PaymentIntent associated with this payment link, as returned by Stripe.</description>
+    <inlineHelpText>The current status of the Stripe PaymentIntent for this payment link.</inlineHelpText>
+    <label>Stripe Payment Intent Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>requires_payment_method</fullName>
+                <default>true</default>
+                <label>requires_payment_method</label>
+            </value>
+            <value>
+                <fullName>requires_confirmation</fullName>
+                <default>false</default>
+                <label>requires_confirmation</label>
+            </value>
+            <value>
+                <fullName>requires_action</fullName>
+                <default>false</default>
+                <label>requires_action</label>
+            </value>
+            <value>
+                <fullName>processing</fullName>
+                <default>false</default>
+                <label>processing</label>
+            </value>
+            <value>
+                <fullName>requires_capture</fullName>
+                <default>false</default>
+                <label>requires_capture</label>
+            </value>
+            <value>
+                <fullName>canceled</fullName>
+                <default>false</default>
+                <label>canceled</label>
+            </value>
+            <value>
+                <fullName>succeeded</fullName>
+                <default>false</default>
+                <label>succeeded</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
