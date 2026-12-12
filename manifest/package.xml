@@ -1,31 +1,203 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
 	<types>
+		<members>*</members>
+		<name>AuthProvider</name>
+	</types>
+	<types>
+		<members>SOLARProject__c.SOLAR_Project</members>
+		<name>CompactLayout</name>
+	</types>
+	<types>
+		<members>Account.External_ID__c</members>
+		<members>Account.QuickBooks_Customer_ID__c</members>
+		<members>Case.Agent__c</members>
+		<members>Case.ZendeskErrorMessage__c</members>
+		<members>Case.Zendesk_Ticket_Id__c</members>
+		<members>Opportunity.Invoice_Status__c</members>
+		<members>Opportunity.QuickBooks_Invoice_ID__c</members>
+		<members>Product2.QBExternalID__c</members>
+		<members>Product2.QuickBooks_Item_ID__c</members>
+		<members>Product2.Sync_With_QuickBooks__c</members>
+		<members>Product2.Synced_With_Quickbooks__c</members>
+		<name>CustomField</name>
+	</types>
+	<types>
+		<members>AssetAccountRefName</members>
+		<members>AssetAccountRefValue</members>
+		<members>CallbackAPIEndpoint</members>
+		<members>ExpenseAccountRefName</members>
+		<members>ExpenseAccountRefValue</members>
+		<members>IncomeAccountRefName</members>
+		<members>IncomeAccountRefValue</members>
+		<members>OPENCAGE_API_KEY</members>
+		<members>OPENCAGE_API_URL</members>
+		<members>PS_AttendeeEmail</members>
+		<members>PS_CalendarEmail</members>
+		<members>PS_GoogleTokenLabel</members>
+		<members>PS_SalesforceTokenLabel</members>
+		<members>PS_ZoomTokenLabel</members>
+		<members>Zendesk_APITOKEN</members>
+		<members>Zendesk_Username</members>
+		<name>CustomLabel</name>
+	</types>
+	<types>
+		<members>*</members>
+		<name>CustomLabels</name>
+	</types>
+	<types>
+		<members>Agent__c</members>
+		<members>Booking__c</members>
+		<members>Country__mdt</members>
+		<members>CourseBooking__c</members>
+		<members>CourseImage__c</members>
+		<members>CourseRating__c</members>
+		<members>Course__c</members>
+		<members>Currency__c</members>
+		<members>DigitalProductToken__c</members>
+		<members>DigitalProduct__c</members>
+		<members>Employ__c</members>
+		<members>ErrorLog__c</members>
+		<members>Experience__c</members>
+		<members>Facebook_Config__mdt</members>
+		<members>FailedJobs__c</members>
+		<members>Google_Config__mdt</members>
+		<members>Lat_Lang__c</members>
+		<members>LinkedIn_Config__mdt</members>
+		<members>LinkedIn_Post_Comment__c</members>
+		<members>LinkedIn_Post__c</members>
+		<members>LogoutEvent__c</members>
+		<members>Media__c</members>
+		<members>MetadataDeploymentResult__e</members>
+		<members>OrderStatus__e</members>
+		<members>PKCEHelper__c</members>
+		<members>PS_SalesforceConfig__c</members>
+		<members>Portfolio__c</members>
+		<members>Project__c</members>
+		<members>RazorpayConfig__mdt</members>
+		<members>RazorpayPaymentLink__c</members>
+		<members>SAP_Account__e</members>
+		<members>SOLARProject__c</members>
+		<members>ScheduledCourse__c</members>
+		<members>Services__c</members>
+		<members>Skill__c</members>
+		<members>Spotify__mdt</members>
+		<members>StripeInvoice__c</members>
 		<members>StripePaymentLink__c</members>
 		<members>StripePaymentTransaction__c</members>
 		<members>Stripe_Webhook_Setting__mdt</members>
+		<members>TestMetadata__mdt</members>
+		<members>Trainer__c</members>
+		<members>TrainingCenter__c</members>
+		<members>Twitter__mdt</members>
+		<members>qb_Customer__c</members>
+		<members>qb_Employee__c</members>
+		<members>qb_Invoice_Line__c</members>
+		<members>qb_Invoice__c</members>
+		<members>qb_Metadata__mdt</members>
+		<members>qb_Payment__c</members>
+		<members>sfdc_Config__mdt</members>
+		<members>zoom_Metadata__mdt</members>
 		<name>CustomObject</name>
 	</types>
 	<types>
-		<members>StripePaymentLink__c</members>
-		<members>StripePaymentTransaction__c</members>
+		<members>*</members>
 		<name>CustomTab</name>
 	</types>
 	<types>
+		<members>DataCloudCredentials</members>
+		<members>Freshworks</members>
+		<members>Google</members>
+		<members>MyZoom</members>
+		<members>OpenCageCredentials</members>
+		<members>RazorPayExternalCredentials</members>
+		<members>SomeAPI</members>
+		<name>ExternalCredential</name>
+	</types>
+	<types>
+		<members>*</members>
+		<name>ExternalDataSource</name>
+	</types>
+	<types>
+		<members>Course_Record_Page</members>
+		<members>Media_Record_Page</members>
+		<members>Scheduled_Course_Record_Page</members>
 		<members>Stripe_Payment_Link_Record_Page</members>
 		<members>Stripe_Payment_Transaction_Record_Page</members>
 		<members>Stripe_Payment_Transaction_Record_Page1</members>
 		<name>FlexiPage</name>
 	</types>
 	<types>
+		<members>*</members>
+		<name>Flow</name>
+	</types>
+	<types>
+		<members>Agent__c-Agent Layout</members>
+		<members>Booking__c-Booking Layout</members>
+		<members>CourseBooking__c-Booking Layout</members>
+		<members>CourseImage__c-Course Image Layout</members>
+		<members>CourseRating__c-Course Rating Layout</members>
+		<members>Course__c-Course Layout</members>
+		<members>Currency__c-Currency Layout</members>
+		<members>DigitalProductToken__c-Digital Product Token Layout</members>
+		<members>DigitalProduct__c-Digital Product Layout</members>
+		<members>Employ__c-Employ Layout</members>
+		<members>ErrorLog__c-Error Log Layout</members>
+		<members>Experience__c-Experience Layout</members>
+		<members>Facebook_Config__mdt-Facebook Config Layout</members>
+		<members>FailedJobs__c-Failed Jobs Layout</members>
+		<members>Google_Config__mdt-Google Config Layout</members>
+		<members>Lat_Lang__c-Lat Lang Layout</members>
+		<members>LinkedIn_Config__mdt-LinkedIn Config Layout</members>
+		<members>LinkedIn_Post_Comment__c-LinkedIn Post Comment Layout</members>
+		<members>LinkedIn_Post__c-LinkedIn Post Layout</members>
+		<members>LogoutEvent__c-LogoutEvent Layout</members>
+		<members>Media__c-Media Layout</members>
+		<members>PKCEHelper__c-PKCE Helper Layout</members>
+		<members>PS_SalesforceConfig__c-Salesforce Config Layout</members>
+		<members>Portfolio__c-Portfolio Layout</members>
+		<members>Project__c-Project Layout</members>
+		<members>RazorpayConfig__mdt-Razorpay Config Layout</members>
+		<members>RazorpayPaymentLink__c-Razorpay Payment Link Layout</members>
+		<members>SOLARProject__c-SOLAR Project Layout</members>
+		<members>ScheduledCourse__c-Scheduled Course Layout</members>
+		<members>Services__c-Services Layout</members>
+		<members>Skill__c-Skill Layout</members>
+		<members>Spotify__mdt-Spotify Layout</members>
+		<members>StripeInvoice__c-Stripe Invoice Layout</members>
 		<members>StripePaymentLink__c-Stripe Payment Link Layout</members>
 		<members>StripePaymentTransaction__c-Stripe Payment Layout</members>
 		<members>StripePaymentTransaction__c-Stripe Refund Layout</members>
 		<members>Stripe_Webhook_Setting__mdt-Stripe Webhook Setting Layout</members>
+		<members>TestMetadata__mdt-Test Metadata Layout</members>
+		<members>Trainer__c-Trainer Layout</members>
+		<members>TrainingCenter__c-Training Center Layout</members>
+		<members>Twitter__mdt-Twitter Layout</members>
+		<members>qb_Customer__c-QuickBooks Customer Layout</members>
+		<members>qb_Employee__c-Quickbooks Employee Layout</members>
+		<members>qb_Invoice_Line__c-Quickbooks Invoice%09Line Layout</members>
+		<members>qb_Invoice__c-Quickbooks Invoice Layout</members>
+		<members>qb_Metadata__mdt-Quickbooks Layout</members>
+		<members>qb_Payment__c-Quickbooks Payment Layout</members>
+		<members>sfdc_Config__mdt-Salesforce Config Layout</members>
 		<name>Layout</name>
 	</types>
 	<types>
+		<members>*</members>
+		<name>LightningComponentBundle</name>
+	</types>
+	<types>
+		<members>*</members>
+		<name>NamedCredential</name>
+	</types>
+	<types>
+		<members>BookingPermissionSet</members>
+		<members>Password_Never_Expires</members>
+		<members>SUNHaven_SOLAR_Permissions</members>
+		<members>Salesforce_Integration_Object</members>
 		<members>Stripe_Payment_Admin</members>
+		<members>UserExternalCredentialsObjectAccess</members>
+		<members>User_External_Credentials_Object_Access_V1</members>
 		<name>PermissionSet</name>
 	</types>
 	<types>
@@ -36,5 +208,23 @@
 		<members>StripePaymentTransaction__c.Update_Payment_Transaction</members>
 		<name>QuickAction</name>
 	</types>
-	<version>66.0</version>
+	<types>
+		<members>GoogleAPIs</members>
+		<members>GoogleAuth</members>
+		<members>OpenCageData</members>
+		<members>ProdTokenEndpoint</members>
+		<members>QBSandbox</members>
+		<members>QBToken</members>
+		<members>SandboxTokenEndpoint</members>
+		<members>SharePoint</members>
+		<members>Zendesk</members>
+		<members>ZoomToken</members>
+		<name>RemoteSiteSetting</name>
+	</types>
+	<types>
+		<members>Contact.Send_Contact_to_SAP</members>
+		<members>Opportunity.Send_Opportunities_to_SAP</members>
+		<name>WorkflowOutboundMessage</name>
+	</types>
+	<version>67.0</version>
 </Package>

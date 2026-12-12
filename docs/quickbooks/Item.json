@@ -1,0 +1,12 @@
+{
+    "Name": "Garden Supplies",
+    "IncomeAccountRef": {
+        "name": "Sales of Product Income",
+        "value": "79"
+    },
+    "Type": "Service",
+    "ExpenseAccountRef": {
+        "name": "Cost of Goods Sold",
+        "value": "80"
+    }
+}
